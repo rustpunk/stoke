@@ -1,0 +1,17 @@
+[package]
+name = "stoke"
+version = "0.1.0-alpha"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+authors = ["Stoke Contributors"]
+description = "HTTP and gRPC load generator CLI. Part of the rustpunk portfolio."
+repository = "https://github.com/rustpunk/stoke"
+homepage = "https://github.com/rustpunk/stoke"
+readme = "README.md"
+keywords = ["load-testing", "http", "grpc", "cli", "rustpunk"]
+categories = ["command-line-utilities"]
+
+[lib]
+path = "src/lib.rs"
+
+[workspace]
